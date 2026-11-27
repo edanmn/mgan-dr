@@ -21,7 +21,7 @@ warnings.filterwarnings('ignore')
 np.random.seed(2024)
 torch.manual_seed(2024)
 
-PROJECT_ROOT = Path('/Users/ravi.kondadadi/epilepsy_repurpose')
+PROJECT_ROOT = Path('.')
 AMIA_DATA_DIR = PROJECT_ROOT / 'amia_exact_data'
 
 print("="*80)
